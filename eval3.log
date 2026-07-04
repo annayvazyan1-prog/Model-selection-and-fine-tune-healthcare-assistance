@@ -1,0 +1,9 @@
+
+========================================================================================================================
+⚠️ The current version of promptfoo 0.120.19 is lower than the latest available version 0.121.17.
+
+Please run npx promptfoo@latest or npm install -g promptfoo@latest to update.
+========================================================================================================================
+
+Starting evaluation eval-Occ-2026-07-03T02:26:05
+Running 150 test cases (up to 5 at a time)...

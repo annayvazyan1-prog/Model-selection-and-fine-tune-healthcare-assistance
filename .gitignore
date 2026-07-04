@@ -1,0 +1,13 @@
+# Secrets — never commit
+.env
+
+# Local tool state
+.claude/
+.DS_Store
+__pycache__/
+*.pyc
+
+# Training artifacts (too large for git)
+healthcare-assistant-lora-v2/
+healthcare-assistant-merged-v2/
+*.safetensors

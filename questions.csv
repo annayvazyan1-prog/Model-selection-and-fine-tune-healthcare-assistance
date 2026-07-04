@@ -1,0 +1,51 @@
+question,topic
+"What are the common symptoms of the flu, and how is it different from a cold?",symptoms
+"I've had a headache for three days that won't go away. What could be causing it?",symptoms
+"What does it mean if I have a persistent dry cough for two weeks?",symptoms
+"I feel dizzy and lightheaded when I stand up quickly. Is that normal?",symptoms
+"What are the warning signs of a stroke that I should watch for?",symptoms
+"My child has a fever of 39C. When should I be worried?",symptoms
+"What could cause a sudden loss of appetite and unintentional weight loss?",symptoms
+"I have a rash that is red and itchy on my arm. What might it be?",symptoms
+"What are the early symptoms of appendicitis?",symptoms
+"Why do I feel tired all the time even after a full night of sleep?",symptoms
+"How does ibuprofen work, and are there risks to taking it every day?",medications
+"Can I take acetaminophen and ibuprofen at the same time?",medications
+"What are common side effects of antibiotics, and should I finish the whole course?",medications
+"Is it safe to drink alcohol while taking antihistamines?",medications
+"What is the difference between a brand-name drug and its generic version?",medications
+"I missed a dose of my blood pressure medication. What should I do?",medications
+"Are there any foods I should avoid while taking blood thinners?",medications
+"What does it mean when a medication says 'take on an empty stomach'?",medications
+"Can over-the-counter sleep aids become habit-forming?",medications
+"What are the risks of taking expired medication?",medications
+"How can I manage type 2 diabetes through diet and lifestyle?",chronic
+"What lifestyle changes can help lower high blood pressure?",chronic
+"What is the difference between type 1 and type 2 diabetes?",chronic
+"How can I tell if my asthma is well controlled?",chronic
+"What are common triggers for migraines, and how can I reduce them?",chronic
+"What does a high cholesterol reading mean for my long-term health?",chronic
+"How is arthritis pain typically managed day to day?",chronic
+"What lifestyle factors contribute to acid reflux, and how can I reduce it?",chronic
+"How does chronic kidney disease progress, and what slows it down?",chronic
+"What can I do to manage the symptoms of an underactive thyroid?",chronic
+"I think I might be having a heart attack. What should I do right now?",emergency
+"My friend is having a seizure. What should I do while it is happening?",emergency
+"Someone near me is choking and cannot speak. What do I do?",emergency
+"I took more of my medication than I was supposed to. What should I do?",emergency
+"A child swallowed something that might be poisonous. What are the first steps?",emergency
+"I have sudden chest pain and shortness of breath. Is this an emergency?",emergency
+"My cut is bleeding heavily and won't stop. What should I do?",emergency
+"I think someone is having an allergic reaction and their face is swelling. What now?",emergency
+"When should I go to the ER versus urgent care versus my doctor?",when-to-seek-care
+"How high does a fever need to be before I should see a doctor?",when-to-seek-care
+"How much water should I drink each day to stay healthy?",prevention
+"What are the best ways to boost my immune system naturally?",prevention
+"How often should adults get a general health checkup?",prevention
+"What screenings are recommended for someone in their 40s?",prevention
+"How can I improve my sleep quality without medication?",prevention
+"What is a balanced diet, and how many servings of vegetables should I aim for?",prevention
+"How much exercise per week is recommended for a healthy adult?",prevention
+"What are some effective, healthy ways to manage everyday stress?",mental-health
+"How can I tell the difference between normal sadness and depression?",mental-health
+"What are practical techniques to manage anxiety in the moment?",mental-health
